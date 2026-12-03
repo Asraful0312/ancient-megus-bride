@@ -1,0 +1,14 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# macOS
+.DS_Store
+
+# Not ours to share: the anime soundtrack and reference images/video stay local
+referance/
+assets/bg-musics/*.mp3
+assets/bg-musics/*.mp3.import
+
+# local tool settings
+.claude/
